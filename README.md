@@ -21,6 +21,9 @@ proxy terpisah per akun dan sesi yang tidak saling bocor.
 > Sebelum install, **selalu cocokkan checksum** file kalian dengan yang ada di
 > dokumen ini. Kalau beda satu karakter pun — **jangan install.**
 
+<img src="./result.jpg" width="320" alt="Hasil">
+
+
 ---
 
 ## Download
